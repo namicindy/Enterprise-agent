@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "type": "SQL only",
+      "question": "What was Apple's total revenue in 2023?",
+      "answer": "According to the database, Apple's total revenue in 2023 was $385.7 billion.",
+      "cost_usd": 0.000961,
+      "duration_seconds": 5.44
+    },
+    {
+      "id": 2,
+      "type": "SQL only",
+      "question": "Which company had the highest net income in 2023? Give me the top 3.",
+      "answer": "The top 3 companies with the highest net income in 2023 are:\n\n1.  **Apple**: $100.9 billion\n2.  **Microsoft**: $82.6 billion\n3.  **Google**: $73.6 billion",
+      "cost_usd": 0.001717,
+      "duration_seconds": 8.39
+    },
+    {
+      "id": 3,
+      "type": "Vector search only",
+      "question": "What regulatory risks does Meta's 2023 annual report mention?",
+      "answer": "According to Meta's 2023 annual report, the company faces several regulatory risks:\n\n*   **General Regulatory Scrutiny and Litigation:** Meta is subject to litigation and regulatory inquiries, which could lead to monetary penalties, damages, diversion of management's time, and enhanced regulatory oversight. These developments can negatively impact user trust and engagement, harm Meta's reputation and brands, and necessitate changes to business practices, ultimately affecting financial results.\n*   **Digital Markets Act (DMA):** The European Union's Digital Markets Act (DMA) poses a significant risk. This act includes substantial penalties for non-compliance and will be enforceable against designated \"gatekeeper\" companies, including Meta, starting in March 2024. The DMA has already led to, and is expected to continue to cause, significant compliance costs and require changes to Meta's products or business practices. The requirements of the DMA are also subject to ongoing interpretation and regulatory engagement.\n*   **Broader Competition Law Changes:** Similar to the DMA, pending or future proposals to modify competition laws in the United States and other jurisdictions could have comparable adverse effects on Meta's business.\n\n(Source: Meta 2023 (10-K))",
+      "cost_usd": 0.001947,
+      "duration_seconds": 11.77
+    },
+    {
+      "id": 4,
+      "type": "Vector search only",
+      "question": "What does Apple's annual report say about supply chain risks related to Taiwan?",
+      "answer": "According to Apple's 2022 10-K report, a substantial portion of the company's manufacturing is performed by outsourcing partners located primarily in Asia, including Taiwan. The report highlights that trade policies, disputes, and other international conflicts can lead to tariffs, sanctions, and other restrictions on international trade, which could materially and adversely affect Apple's business, especially in regions with significant supply chain operations. An example cited is the tensions between the U.S. and China, which have resulted in tariffs on imports from mainland China.",
+      "cost_usd": 0.001477,
+      "duration_seconds": 40.64
+    },
+    {
+      "id": 5,
+      "type": "SQL + Vector search (combined)",
+      "question": "What was Amazon's hardware revenue in 2023, and what do their annual reports say about supply chain risks?",
+      "answer": "According to the database, Amazon's total hardware revenue in 2023 was $15.4 billion (sum of quarterly revenues: $3.5B, $3.6B, $3.8B, and $4.5B).\n\nRegarding supply chain risks, Amazon's 2023 and 2022 annual reports (10-K) refer to Item 1A of Part I, \"Risk Factors,\" for a detailed discussion of potential risks. The provided search results highlight regulatory challenges in countries like India and the PRC, which could impact their business structures and activities, particularly concerning foreign ownership and online multi-brand retail trading. However, the search results do not explicitly detail specific supply chain risks beyond these general regulatory mentions.",
+      "cost_usd": 0.002358,
+      "duration_seconds": 8.95
+    }
+  ],
+  "summary": {
+    "total_questions": 5,
+    "total_cost_usd": 0.00846,
+    "avg_cost_usd": 0.001692,
+    "total_duration_s": 75.19,
+    "avg_duration_s": 15.04,
+    "estimated_cost_per_100_queries": 0.1692
+  }
+}

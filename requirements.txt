@@ -1,0 +1,25 @@
+#  Phase 1: ETL & Vector Database 
+pypdf2                       # Read and parse PDF files
+sentence-transformers        # HuggingFace model used to create embeddings
+qdrant-client                # Client for the Qdrant vector database
+langchain-text-splitters     # Smart text chunking
+
+#  Phase 2: LangGraph Agent 
+langgraph                     # Build the agent's state graph
+langchain                     # Core LLM framework
+langchain-google-genai        # Connector for Gemini (free LLM)
+instructor                    # Extract structured data (Pydantic) from the LLM
+pydantic                       # Data validation and typing
+
+#  Phase 3: API & Deployment 
+fastapi                        # Build the REST API
+uvicorn[standard]              # Server used to run FastAPI
+python-dotenv                  # Read environment variables (.env)
+
+#  Phase 4: RAGAS Evaluation 
+ragas                          # Evaluate RAG response quality
+
+#  General utilities 
+pandas                          # Tabular data manipulation
+tqdm                            # Progress bars in the terminal
+requests                        # Download SEC reports

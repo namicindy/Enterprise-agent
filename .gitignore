@@ -1,0 +1,21 @@
+#  Secret files 
+.env                  # API keys (NEVER commit this!)
+*.key
+credentials.json
+
+#  Python 
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+#  Raw data 
+data/raw/*.pdf        # PDFs can be large
+*.db                  # Local SQLite database
+
+#  OS / IDE 
+.DS_Store             # MacOS
+.idea/                # PyCharm
+.vscode/              # VS Code (optional, some prefer to keep it)

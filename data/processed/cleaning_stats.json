@@ -1,0 +1,92 @@
+{
+  "amazon_2022.txt": {
+    "raw_chars": 278724,
+    "cleaned_chars": 267767,
+    "raw_lines": 9,
+    "cleaned_lines": 0,
+    "reduction_pct": 3.9,
+    "raw_kb": 272.2,
+    "cleaned_kb": 261.5
+  },
+  "amazon_2023.txt": {
+    "raw_chars": 296033,
+    "cleaned_chars": 284097,
+    "raw_lines": 9,
+    "cleaned_lines": 0,
+    "reduction_pct": 4.0,
+    "raw_kb": 289.1,
+    "cleaned_kb": 277.4
+  },
+  "apple_2022.txt": {
+    "raw_chars": 233518,
+    "cleaned_chars": 221810,
+    "raw_lines": 9,
+    "cleaned_lines": 57,
+    "reduction_pct": 5.0,
+    "raw_kb": 228.0,
+    "cleaned_kb": 216.6
+  },
+  "apple_2023.txt": {
+    "raw_chars": 216895,
+    "cleaned_chars": 205571,
+    "raw_lines": 9,
+    "cleaned_lines": 57,
+    "reduction_pct": 5.2,
+    "raw_kb": 211.8,
+    "cleaned_kb": 200.8
+  },
+  "google_2022.txt": {
+    "raw_chars": 350130,
+    "cleaned_chars": 333166,
+    "raw_lines": 7,
+    "cleaned_lines": 0,
+    "reduction_pct": 4.8,
+    "raw_kb": 341.9,
+    "cleaned_kb": 325.4
+  },
+  "google_2023.txt": {
+    "raw_chars": 371785,
+    "cleaned_chars": 354389,
+    "raw_lines": 7,
+    "cleaned_lines": 0,
+    "reduction_pct": 4.7,
+    "raw_kb": 363.1,
+    "cleaned_kb": 346.1
+  },
+  "meta_2022.txt": {
+    "raw_chars": 483103,
+    "cleaned_chars": 473347,
+    "raw_lines": 7,
+    "cleaned_lines": 0,
+    "reduction_pct": 2.0,
+    "raw_kb": 471.8,
+    "cleaned_kb": 462.3
+  },
+  "meta_2023.txt": {
+    "raw_chars": 513042,
+    "cleaned_chars": 502056,
+    "raw_lines": 7,
+    "cleaned_lines": 0,
+    "reduction_pct": 2.1,
+    "raw_kb": 501.0,
+    "cleaned_kb": 490.3
+  },
+  "microsoft_2022.txt": {
+    "raw_chars": 416753,
+    "cleaned_chars": 326263,
+    "raw_lines": 12886,
+    "cleaned_lines": 2646,
+    "reduction_pct": 21.7,
+    "raw_kb": 407.0,
+    "cleaned_kb": 318.6
+  },
+  "microsoft_2023.txt": {
+    "raw_chars": 392770,
+    "cleaned_chars": 339841,
+    "raw_lines": 8366,
+    "cleaned_lines": 1961,
+    "reduction_pct": 13.5,
+    "raw_kb": 383.6,
+    "cleaned_kb": 331.9
+  }
+}
